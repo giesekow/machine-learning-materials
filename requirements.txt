@@ -1,0 +1,12 @@
+ipykernel==7.1.0
+ipython==8.38.0
+jupyter_client==8.7.0
+jupyter_core==5.9.1
+matplotlib==3.10.8
+numpy==2.2.6
+pillow==12.1.0
+scikit-learn==1.7.2
+scipy==1.15.3
+torch==2.9.1
+torchvision==0.24.1
+tornado==6.5.4
